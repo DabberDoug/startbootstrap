@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Doug</title>
-  <meta name="description" content="Doug's personal site: gaming, projects and the Uber Azeroth summoning service. Coming soon.">
+  <title>dg</title>
+  <meta name="description" content="Doug's personal site: logs, projects and the Uber Azeroth summoning service. Coming soon.">
   <meta name="theme-color" content="#0a0b0e">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0b0e'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='-apple-system,Segoe UI,sans-serif' font-size='40' font-weight='700' fill='%23f2f2f4'%3ED%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0b0e'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='-apple-system,Segoe UI,sans-serif' font-size='34' font-weight='700' fill='%23f2f2f4'%3Edg%3C/text%3E%3C/svg%3E">
   <style>
     /* Temporary coming-soon page. The real design system arrives in Milestone 1. */
     :root {
@@ -44,14 +44,10 @@
       to   { transform: translate(14%, 10%) scale(1.15); }
     }
     main { position: relative; text-align: center; }
-    h1 {
-      font-size: clamp(4.5rem, 20vw, 11rem);
-      font-weight: 700;
-      letter-spacing: -0.06em;
-      line-height: 1;
-      padding-bottom: 0.12em; /* room for the descender on the "g" */
-    }
-    h1 span { color: rgb(160, 135, 255); }
+    /* The dg logo is drawn as vector shapes (SVG) so it looks identical on every device. */
+    .logo { color: var(--text); line-height: 0; }
+    .logo svg { width: clamp(9rem, 42vw, 15rem); height: auto; overflow: visible; }
+    .logo .dot { fill: rgb(160, 135, 255); }
     p.lede {
       margin-top: 1.25em;
       color: var(--muted);
@@ -82,8 +78,22 @@
 <body>
   <div class="light" aria-hidden="true"></div>
   <main>
-    <h1>Doug<span>.</span></h1>
-    <p class="lede">Gaming, projects and the Uber&nbsp;Azeroth summoning service.</p>
+    <h1 class="logo">
+      <svg viewBox="0 0 200 160" role="img" aria-labelledby="logo-title">
+        <title id="logo-title">dg</title>
+        <g fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round">
+          <!-- d: round bowl + tall stem -->
+          <circle cx="40" cy="70" r="26"/>
+          <path d="M66 12 V96"/>
+          <!-- g: round bowl, ear, and a closed round loop underneath -->
+          <circle cx="126" cy="70" r="26"/>
+          <path d="M146 52 L164 44"/>
+          <ellipse cx="126" cy="126" rx="30" ry="20"/>
+        </g>
+        <circle class="dot" cx="186" cy="89" r="9"/>
+      </svg>
+    </h1>
+    <p class="lede">Logs, projects and the Uber&nbsp;Azeroth summoning service.</p>
     <p class="status">Under construction</p>
   </main>
 </body>

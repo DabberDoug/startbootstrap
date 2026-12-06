@@ -6,6 +6,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 ## [Unreleased]
 
 ### Added
+- 2026-12-06 — "dg" SVG logo replaces the "Doug." wordmark; tagline now starts with "Logs".
 - 2026-12-06 — Coming-soon page (`index.html`) and `.nojekyll` for GitHub Pages.
 - 2026-12-06 — Logs archive scope: WotLK and Classic characters, placeholders until linked.
 - 2026-12-06 — Site identity changed to "Doug"; Uber Azeroth summoning service named.

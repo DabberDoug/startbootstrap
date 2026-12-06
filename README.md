@@ -1,6 +1,6 @@
-# Doug
+# dg
 
-A personal website: my online identity, World of Warcraft characters, raid logs
+Doug's personal website: my online identity, World of Warcraft characters, raid logs
 and parses, a summoning service, personal projects and social profiles.
 
 The site is also a portfolio piece. It is built in collaboration with Claude

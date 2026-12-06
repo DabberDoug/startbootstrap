@@ -79,6 +79,7 @@ direction and architecture are agreed (Milestone 0).
 | 2026-12-06 | The website cannot talk to a WoW addon directly; any link goes through copy/paste or files | Blizzard blocks addons from internet access |
 | 2026-12-06 | The summoning addon is **Summon Ledger**, self-built with Claude on the owner's PC. It will also be featured as a project | Owner's own work; strong portfolio piece |
 | 2026-12-06 | Site identity is **Doug**; "DabberDoug" is retired. Summoning service is branded **Uber Azeroth** | From interview |
+| 2026-12-06 | Brand mark is **dg**: custom SVG logo with a round-bottomed (closed loop) "g". Tagline leads with "Logs" instead of "Gaming" | Owner's direction; SVG looks identical on every device, unlike fonts |
 | 2026-12-06 | Host on **GitHub Pages**, free github.io address for now; launch a coming-soon page first | Free, already on GitHub; proves publishing works before design work |
 | 2026-12-06 | Pages publishes from the `claude/personal-gaming-website-o6qd9q` branch (root folder) with `.nojekyll` | `master` still holds the old site and its startbootstrap.com CNAME |
 | 2026-12-06 | Summon Ledger code now lives at DabberDoug/SummonLedger (private). Summons are paid in gold, tracked by the addon | Backup, portfolio, integration |
