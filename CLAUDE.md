@@ -5,8 +5,9 @@ Read this first, then ROADMAP.md, before doing anything.
 
 ## About the project
 
-A personal website for DabberDoug: online identity, World of Warcraft
-characters, historical raid logs/parses, a summoning service, personal
+A personal website for Doug ("DabberDoug" is an old, unused nickname; do not
+use it as the site's identity, though it remains the GitHub account name): online identity, World of Warcraft
+characters, historical raid logs/parses, the Uber Azeroth summoning service (summons to Kargath, Badlands), personal
 projects and social profiles. It also serves as a portfolio piece showing
 how to direct AI to deliver a real project.
 

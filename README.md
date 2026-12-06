@@ -1,4 +1,4 @@
-# DabberDoug
+# Doug
 
 A personal website: my online identity, World of Warcraft characters, raid logs
 and parses, a summoning service, personal projects and social profiles.
@@ -22,7 +22,7 @@ documented alongside the code.
 
 - **Home:** a full-screen background video with a minimal "liquid glass" interface
 - **Logs & Parses:** an archive of raid performance from previous expansions
-- **Summoning Service:** what it is and how to request a summon
+- **Uber Azeroth:** my summoning service (summons to Kargath, Badlands)
 - **Projects:** websites and other work, including this site
 - **How this was built:** how the site was planned and built with AI
 

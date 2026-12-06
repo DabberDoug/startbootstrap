@@ -44,9 +44,10 @@ direction and architecture are agreed (Milestone 0).
 - One-time export of historical Warcraft Logs data into the project
 - Presentation by expansion / character / boss
 
-## Milestone 6 — Summoning Service page ⏳
+## Milestone 6 — Uber Azeroth (summoning service) page ⏳
 
-- Service description, how to request a summon in-game
+- Service description: summons to Kargath, Badlands
+- "Request a summon" box (approach under discussion; see open questions)
 
 ## Milestone 7 — "How this was built" ⏳
 
@@ -74,6 +75,7 @@ direction and architecture are agreed (Milestone 0).
 | 2026-12-06 | Historical logs are stored as files in the project, not fetched live | Old data never changes; faster, free, no API keys |
 | 2026-12-06 | The website cannot talk to a WoW addon directly; any link goes through copy/paste or files | Blizzard blocks addons from internet access |
 | 2026-12-06 | The summoning addon is **Summon Ledger**, self-built with Claude on the owner's PC. It will also be featured as a project | Owner's own work; strong portfolio piece |
+| 2026-12-06 | Site identity is **Doug**; "DabberDoug" is retired. Summoning service is branded **Uber Azeroth** | From interview |
 | 2026-12-06 | Summon Ledger code now lives at DabberDoug/SummonLedger (private). Summons are paid in gold, tracked by the addon | Backup, portfolio, integration |
 | 2026-12-06 | Website summon sign-up is lower priority: the addon already picks up requests from in-game chat and invites automatically | Avoids building a backend the addon makes unnecessary |
 
@@ -82,5 +84,6 @@ direction and architecture are agreed (Milestone 0).
 
 - Which expansions / characters belong in the logs archive? Warcraft Logs profile link?
 - Which projects can be shown publicly?
-- Name shown on the site: "DabberDoug", real name, or both?
+- "Request a summon" box: how a website name entry reaches the warlock in-game (see discussion 2026-12-06)
+- Warlock character name, realm and faction for Uber Azeroth
 - Tooling: Bootstrap, plain modern CSS, or a lightweight site generator?
