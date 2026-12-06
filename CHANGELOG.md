@@ -6,6 +6,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 ## [Unreleased]
 
 ### Added
+- 2026-12-06 — Recorded Summon Ledger (self-built addon) in the roadmap.
 - 2026-12-06 — Project documents: README, ROADMAP, CHANGELOG and CLAUDE.md.
 
 ### Removed

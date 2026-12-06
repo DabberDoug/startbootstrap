@@ -72,10 +72,12 @@ direction and architecture are agreed (Milestone 0).
 | 2026-12-06 | Use own gameplay footage, not a third-party music video | Avoids copyright problems |
 | 2026-12-06 | Historical logs are stored as files in the project, not fetched live | Old data never changes; faster, free, no API keys |
 | 2026-12-06 | The website cannot talk to a WoW addon directly; any link goes through copy/paste or files | Blizzard blocks addons from internet access |
+| 2026-12-06 | The summoning addon is **Summon Ledger**, self-built with Claude on the owner's PC. It will also be featured as a project | Owner's own work; strong portfolio piece |
 
 ## Open questions
 
-- Is the summoning addon self-written or an existing addon? What is it called?
+- Put Summon Ledger's code in its own GitHub repository (from the home PC) so the website can link to it and later integrate with it?
+
 - Are summons paid in gold? (Real-money sales break Blizzard's Terms of Service.)
 - Which expansions / characters belong in the logs archive? Warcraft Logs profile link?
 - Which projects can be shown publicly?
