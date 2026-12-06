@@ -41,6 +41,8 @@ direction and architecture are agreed (Milestone 0).
 
 ## Milestone 5 — Logs & Parses archive ⏳
 
+- Launch with placeholder entries; real logs linked later
+- Characters: Wrath of the Lich King (WotLK) and other Classic-era characters
 - One-time export of historical Warcraft Logs data into the project
 - Presentation by expansion / character / boss
 
@@ -82,7 +84,7 @@ direction and architecture are agreed (Milestone 0).
 ## Open questions
 
 
-- Which expansions / characters belong in the logs archive? Warcraft Logs profile link?
+- Hosting: GitHub Pages vs alternatives; buy a custom domain? (discussed 2026-12-06)
 - Which projects can be shown publicly?
 - "Request a summon" box: how a website name entry reaches the warlock in-game (see discussion 2026-12-06)
 - Warlock character name, realm and faction for Uber Azeroth

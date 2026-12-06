@@ -6,6 +6,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 ## [Unreleased]
 
 ### Added
+- 2026-12-06 — Logs archive scope: WotLK and Classic characters, placeholders until linked.
 - 2026-12-06 — Site identity changed to "Doug"; Uber Azeroth summoning service named.
 - 2026-12-06 — Linked Summon Ledger repository; updated addon constraints and decisions.
 - 2026-12-06 — Recorded Summon Ledger (self-built addon) in the roadmap.
