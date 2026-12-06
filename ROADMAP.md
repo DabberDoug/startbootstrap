@@ -11,6 +11,7 @@ direction and architecture are agreed (Milestone 0).
 
 - ✅ Decide to start fresh (old site files removed from the working branch)
 - ✅ Create project documents (README, ROADMAP, CHANGELOG, CLAUDE.md)
+- ✅ Hosting: GitHub Pages on the free address; launch early with a coming-soon page
 - 🔄 Interview: audience, visual direction, content, features
 - ⏳ Agree design direction (moodboard + written art direction)
 - ⏳ Agree architecture (tools, folder structure, where content lives, hosting)
@@ -78,13 +79,15 @@ direction and architecture are agreed (Milestone 0).
 | 2026-12-06 | The website cannot talk to a WoW addon directly; any link goes through copy/paste or files | Blizzard blocks addons from internet access |
 | 2026-12-06 | The summoning addon is **Summon Ledger**, self-built with Claude on the owner's PC. It will also be featured as a project | Owner's own work; strong portfolio piece |
 | 2026-12-06 | Site identity is **Doug**; "DabberDoug" is retired. Summoning service is branded **Uber Azeroth** | From interview |
+| 2026-12-06 | Host on **GitHub Pages**, free github.io address for now; launch a coming-soon page first | Free, already on GitHub; proves publishing works before design work |
+| 2026-12-06 | Pages publishes from the `claude/personal-gaming-website-o6qd9q` branch (root folder) with `.nojekyll` | `master` still holds the old site and its startbootstrap.com CNAME |
 | 2026-12-06 | Summon Ledger code now lives at DabberDoug/SummonLedger (private). Summons are paid in gold, tracked by the addon | Backup, portfolio, integration |
 | 2026-12-06 | Website summon sign-up is lower priority: the addon already picks up requests from in-game chat and invites automatically | Avoids building a backend the addon makes unnecessary |
 
 ## Open questions
 
 
-- Hosting: GitHub Pages vs alternatives; buy a custom domain? (discussed 2026-12-06)
+- Custom domain (later) and repository rename
 - Which projects can be shown publicly?
 - "Request a summon" box: how a website name entry reaches the warlock in-game (see discussion 2026-12-06)
 - Warlock character name, realm and faction for Uber Azeroth
