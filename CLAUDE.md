@@ -59,8 +59,11 @@ understand the systems, not write every line.
 - Background video must be owned footage (own gameplay), not third-party music
   videos. Autoplay video must be muted; sound only via a user toggle.
 - WoW addons cannot access the internet. Any website-to-addon link must go
-  through copy/paste codes or files read on `/reload`. Never automate actions
-  that would count as botting; a human always clicks invite.
+  through copy/paste codes or files read on `/reload`. Summon Ledger
+  (github.com/DabberDoug/SummonLedger) already has a text export/import format
+  (`SLX1`, see its Transfer.lua); reuse that pattern rather than inventing one.
+  Never automate anything Blizzard protects (e.g. casting); the summon itself
+  stays a human key press.
 - Do not present real-money sales of in-game services (Blizzard ToS).
 - Never commit secrets (API keys, client secrets). Historical log data is
   exported once and stored as files rather than fetched live.

@@ -56,6 +56,7 @@ direction and architecture are agreed (Milestone 0).
 
 - Online summon sign-up form (needs a small backend for storing names + spam protection)
 - Addon import: website generates a code the addon reads in-game
+- Website import code, if still wanted, reuses Summon Ledger's `SLX1` export format
 - Optional companion PC app that hands the queue to the addon
 - Rename repository to `dabberdoug.github.io`
 - Custom domain
@@ -73,12 +74,12 @@ direction and architecture are agreed (Milestone 0).
 | 2026-12-06 | Historical logs are stored as files in the project, not fetched live | Old data never changes; faster, free, no API keys |
 | 2026-12-06 | The website cannot talk to a WoW addon directly; any link goes through copy/paste or files | Blizzard blocks addons from internet access |
 | 2026-12-06 | The summoning addon is **Summon Ledger**, self-built with Claude on the owner's PC. It will also be featured as a project | Owner's own work; strong portfolio piece |
+| 2026-12-06 | Summon Ledger code now lives at DabberDoug/SummonLedger (private). Summons are paid in gold, tracked by the addon | Backup, portfolio, integration |
+| 2026-12-06 | Website summon sign-up is lower priority: the addon already picks up requests from in-game chat and invites automatically | Avoids building a backend the addon makes unnecessary |
 
 ## Open questions
 
-- Put Summon Ledger's code in its own GitHub repository (from the home PC) so the website can link to it and later integrate with it?
 
-- Are summons paid in gold? (Real-money sales break Blizzard's Terms of Service.)
 - Which expansions / characters belong in the logs archive? Warcraft Logs profile link?
 - Which projects can be shown publicly?
 - Name shown on the site: "DabberDoug", real name, or both?
