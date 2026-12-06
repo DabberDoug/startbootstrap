@@ -1,8 +1,33 @@
-# DabberDoug — personal site
+# DabberDoug
 
-A fresh start. The previous contents of this repository (an old copy of the
-Start Bootstrap catalogue site) remain on the `master` branch for reference
-but are not part of this project.
+A personal website: my online identity, World of Warcraft characters, raid logs
+and parses, a summoning service, personal projects and social profiles.
 
-Status: planning. Design direction and architecture are being agreed before
-any implementation begins.
+The site is also a portfolio piece. It is built in collaboration with Claude
+(Anthropic's AI assistant), and the process of directing that collaboration is
+documented alongside the code.
+
+> **Status:** Planning. The design direction and architecture are being agreed
+> before any implementation begins. See [ROADMAP.md](ROADMAP.md).
+
+## Project documents
+
+| File | What it is for |
+| --- | --- |
+| [ROADMAP.md](ROADMAP.md) | Milestones, decisions made so far and open questions |
+| [CHANGELOG.md](CHANGELOG.md) | A dated record of every notable change |
+| [CLAUDE.md](CLAUDE.md) | Standing instructions Claude reads at the start of every session |
+
+## Planned sections
+
+- **Home:** a full-screen background video with a minimal "liquid glass" interface
+- **Logs & Parses:** an archive of raid performance from previous expansions
+- **Summoning Service:** what it is and how to request a summon
+- **Projects:** websites and other work, including this site
+- **How this was built:** how the site was planned and built with AI
+
+## History
+
+This repository previously held an old copy of the Start Bootstrap catalogue
+site. That code is kept on the `master` branch for reference only and is not
+part of this project.

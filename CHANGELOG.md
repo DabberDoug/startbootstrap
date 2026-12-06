@@ -1,0 +1,13 @@
+# Changelog
+
+Every notable change to this project is recorded here, newest first.
+Format based on [Keep a Changelog](https://keepachangelog.com/).
+
+## [Unreleased]
+
+### Added
+- 2026-12-06 — Project documents: README, ROADMAP, CHANGELOG and CLAUDE.md.
+
+### Removed
+- 2026-12-06 — All files from the old Start Bootstrap catalogue site
+  (still available on the `master` branch).

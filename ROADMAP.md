@@ -1,0 +1,83 @@
+# Roadmap
+
+Status legend: ✅ done · 🔄 in progress · ⏳ planned · 💡 idea / later
+
+The milestones below are a **draft**. They will be firmed up once the design
+direction and architecture are agreed (Milestone 0).
+
+---
+
+## Milestone 0 — Discovery & agreement 🔄
+
+- ✅ Decide to start fresh (old site files removed from the working branch)
+- ✅ Create project documents (README, ROADMAP, CHANGELOG, CLAUDE.md)
+- 🔄 Interview: audience, visual direction, content, features
+- ⏳ Agree design direction (moodboard + written art direction)
+- ⏳ Agree architecture (tools, folder structure, where content lives, hosting)
+- ⏳ Final milestone plan
+
+## Milestone 1 — Design system ⏳
+
+- Colour, typography, spacing and motion rules
+- "Liquid glass" panel component, tested for readability and performance
+- Rules for reduced-motion and accessibility
+- A single prototype page to validate the look on iPhone and desktop
+
+## Milestone 2 — Site skeleton & hosting ⏳
+
+- Page structure and navigation (desktop and mobile)
+- Editable content files kept separate from layout code
+- Automatic publishing to GitHub Pages
+
+## Milestone 3 — Home & hero video ⏳
+
+- Background video (own gameplay footage), still image fallback, optional sound toggle
+- Intro, social links
+
+## Milestone 4 — Projects ⏳
+
+- Project entries driven from a single content file
+- Case-study layout for larger projects
+
+## Milestone 5 — Logs & Parses archive ⏳
+
+- One-time export of historical Warcraft Logs data into the project
+- Presentation by expansion / character / boss
+
+## Milestone 6 — Summoning Service page ⏳
+
+- Service description, how to request a summon in-game
+
+## Milestone 7 — "How this was built" ⏳
+
+- Process write-up, decisions, prompting examples
+
+## Later 💡
+
+- Online summon sign-up form (needs a small backend for storing names + spam protection)
+- Addon import: website generates a code the addon reads in-game
+- Optional companion PC app that hands the queue to the addon
+- Rename repository to `dabberdoug.github.io`
+- Custom domain
+
+---
+
+## Decisions so far
+
+| Date | Decision | Why |
+| --- | --- | --- |
+| 2026-12-06 | Start from an empty project rather than adapt the old Start Bootstrap site | The old code was from 2019, outdated and unrelated to this site |
+| 2026-12-06 | Personal site, primarily for myself, with gaming as the main content | From interview |
+| 2026-12-06 | Visual style: minimal, inspired by iOS "Liquid Glass", over a background video | From interview |
+| 2026-12-06 | Use own gameplay footage, not a third-party music video | Avoids copyright problems |
+| 2026-12-06 | Historical logs are stored as files in the project, not fetched live | Old data never changes; faster, free, no API keys |
+| 2026-12-06 | The website cannot talk to a WoW addon directly; any link goes through copy/paste or files | Blizzard blocks addons from internet access |
+
+## Open questions
+
+- Is the summoning addon self-written or an existing addon? What is it called?
+- Are summons paid in gold? (Real-money sales break Blizzard's Terms of Service.)
+- Which expansions / characters belong in the logs archive? Warcraft Logs profile link?
+- Which projects can be shown publicly?
+- Name shown on the site: "DabberDoug", real name, or both?
+- Tooling: Bootstrap, plain modern CSS, or a lightweight site generator?
